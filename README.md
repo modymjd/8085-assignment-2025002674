@@ -13,6 +13,3 @@
 
 ## Testing
 
-Load and run each `.asm` file separately in GNUSim8085. Before running, set the input memory addresses specified in the assignment. Inspect the output memory addresses after the program halts. For Q3, the input length must be between 1 and 255.
-
-Verify public access in a private browser window, and submit the repository URL through the course form.
